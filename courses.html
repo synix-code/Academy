@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Courses | Synix Academy</title>
+  <meta name="description" content="Browse 100+ premium coding courses at Synix Academy across web, mobile, AI, cloud, cybersecurity, game dev, and data.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="courses">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>
+          <strong>Synix Academy</strong>
+          <small>Premium code mastery</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html" class="is-active">Courses</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-ghost" href="about.html">Meet Synix</a>
+    </header>
+
+    <main class="section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Course library</span>
+        <h1>120 coding courses across the hottest tech domains.</h1>
+        <p>Click any course card and its dedicated detail page will open with curriculum, outcomes, tools, and a purchase form.</p>
+      </div>
+
+      <section class="filter-bar reveal delay-1">
+        <div>
+          <label for="search">Search courses</label>
+          <input id="search" type="search" placeholder="Try React, Python, AI, Cybersecurity...">
+        </div>
+        <div>
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="course-grid" id="course-grid"></section>
+    </main>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

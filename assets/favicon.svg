@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="synixGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc978"/>
+      <stop offset="100%" stop-color="#7ef0c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#08111b"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#synixGradient)"/>
+  <path d="M40.8 19.5c-2.2-1.8-5-2.7-8.5-2.7-6.8 0-11.8 3.1-14.8 8.7l7.1 3.2c1.7-2.9 4.2-4.5 7.7-4.5 2.6 0 4.5.9 5.5 2.3 1.9 2.3.9 5.2-2.5 7.8l-3.4 2.5c-4.6 3.4-7 6.9-6.5 12.7h7.9c-.2-2.7.9-4.5 3.7-6.5l3.1-2.2c6.6-4.7 7.4-12.9.7-18.3Z" fill="#08111b"/>
+  <circle cx="30" cy="48" r="3.6" fill="#08111b"/>
+</svg>
